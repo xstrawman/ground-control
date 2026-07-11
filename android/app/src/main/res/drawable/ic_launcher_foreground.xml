@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pig body / space suit -->
+    <path
+        android:fillColor="#FFFF8CB8"
+        android:pathData="M36,62 Q54,78 72,62 L72,78 Q54,92 36,78 Z" />
+    <path
+        android:fillColor="#FFE85A8F"
+        android:pathData="M40,64 Q54,74 68,64 L68,76 Q54,84 40,76 Z" />
+    <!-- Suit panel -->
+    <path
+        android:fillColor="#FF00F5FF"
+        android:pathData="M48,68h12v8h-12z" />
+    <!-- Helmet ring -->
+    <path
+        android:fillColor="#FFCCCCDD"
+        android:pathData="M54,30m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Helmet glass -->
+    <path
+        android:fillColor="#8800F5FF"
+        android:pathData="M54,32m-19,0a19,19 0,1 1,38 0a19,19 0,1 1,-38 0" />
+    <path
+        android:fillColor="#44FFFFFF"
+        android:pathData="M44,28 Q54,22 64,30 L62,38 Q54,34 46,36 Z" />
+    <!-- Pig face -->
+    <path
+        android:fillColor="#FFFFB6C8"
+        android:pathData="M54,38m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <!-- Ears -->
+    <path
+        android:fillColor="#FFFF8CB8"
+        android:pathData="M40,30 Q34,18 30,26 Q36,32 40,30 Z" />
+    <path
+        android:fillColor="#FFFF8CB8"
+        android:pathData="M68,30 Q74,18 78,26 Q72,32 68,30 Z" />
+    <path
+        android:fillColor="#FFFFB6C8"
+        android:pathData="M41,29 Q37,22 34,27 Q38,30 41,29 Z" />
+    <path
+        android:fillColor="#FFFFB6C8"
+        android:pathData="M67,29 Q71,22 74,27 Q70,30 67,29 Z" />
+    <!-- Snout -->
+    <path
+        android:fillColor="#FFFF9BB5"
+        android:pathData="M54,44m-8,0a8,7 0,1 1,16 0a8,7 0,1 1,-16 0" />
+    <path
+        android:fillColor="#FFCC4477"
+        android:pathData="M50,44m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FFCC4477"
+        android:pathData="M58,44m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FF222233"
+        android:pathData="M48,38m-2,0a2,2.5 0,1 1,4 0a2,2.5 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FF222233"
+        android:pathData="M60,38m-2,0a2,2.5 0,1 1,4 0a2,2.5 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M49,37m-0.8,0a0.8,0.8 0,1 1,1.6 0a0.8,0.8 0,1 1,-1.6 0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M61,37m-0.8,0a0.8,0.8 0,1 1,1.6 0a0.8,0.8 0,1 1,-1.6 0" />
+    <!-- Curly tail antenna -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFF8CB8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M72,70 Q82,62 80,52 Q78,44 84,40" />
+    <path
+        android:fillColor="#FFFF2E97"
+        android:pathData="M84,40m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <!-- Floating hoof gloves -->
+    <path
+        android:fillColor="#FFFF8CB8"
+        android:pathData="M30,66m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FFFF8CB8"
+        android:pathData="M78,66m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- Jetpack flames -->
+    <path
+        android:fillColor="#FFFF6B35"
+        android:pathData="M46,82 L50,92 L54,82 Z" />
+    <path
+        android:fillColor="#FFFFD700"
+        android:pathData="M50,82 L54,90 L58,82 Z" />
+    <path
+        android:fillColor="#FF00F5FF"
+        android:pathData="M54,82 L58,92 L62,82 Z" />
+</vector>
